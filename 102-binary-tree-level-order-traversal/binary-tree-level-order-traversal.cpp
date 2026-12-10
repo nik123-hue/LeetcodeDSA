@@ -6,9 +6,9 @@ public:
         queue<TreeNode*> q;
         q.push(root);
         while(!q.empty()){
-            int n = q.size();
+            int size = q.size();
             vector<int> level;
-            for(int i=0;i<n;i++){
+            for(int i=0;i<size;i++){
                 TreeNode* node = q.front();
                   q.pop();
                   if(node->left != NULL) q.push(node->left);
