@@ -24,8 +24,8 @@ public:
             TreeNode* Node = q.front();
             q.pop();
             v.push_back(Node->val);
-            if(Node->left) q.push(Node->left);
-            if(Node->right) q.push(Node->right);
+            if(Node->left != NULL) q.push(Node->left);
+            if(Node->right != NULL) q.push(Node->right);
             }
             if(level %2 ==0){
                 reverse(v.begin(),v.end());
