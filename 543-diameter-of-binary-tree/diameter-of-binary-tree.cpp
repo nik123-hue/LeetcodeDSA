@@ -6,11 +6,11 @@ public:
         return diameter; 
     }
     private:
-      int height(TreeNode* node , int &diameter){
-        if(node==NULL) return 0;
-        int lh = height(node->left , diameter);
-        int rh = height(node->right , diameter);
-        diameter = max(diameter , lh+rh);
-        return max(lh,rh)+1;
-      }
+    int height(TreeNode* Node, int &diameter){
+        if(Node==NULL) return 0;
+        int lh = height(Node->left,diameter);
+        int rh = height(Node->right,diameter);
+        diameter = max(diameter,lh+rh);
+        return 1+max(lh,rh);
+    }
 };
