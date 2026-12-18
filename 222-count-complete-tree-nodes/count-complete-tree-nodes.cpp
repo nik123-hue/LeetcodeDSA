@@ -1,27 +1,25 @@
-
 class Solution {
 public:
     int countNodes(TreeNode* root) {
-        if(root==NULL) return 0;
-        int lh = findHeightLeft(root);
-        int rh = findHeightRight(root);
+        int lh = findLeftHeight(root);
+        int rh = findRightHeight(root);
         if(lh==rh) return (1<<lh)-1;
-        return 1 + countNodes(root->left) + countNodes (root->right);   
+        return 1 + countNodes(root->left) + countNodes(root->right);
     }
-     int findHeightLeft(TreeNode* node){
+    int findLeftHeight(TreeNode* Node){
         int height = 0;
-        while(node){
+        while(Node){
             height++;
-            node = node->left;
+            Node = Node->left;
+        } 
+        return height; 
+    }
+        int findRightHeight(TreeNode* Node){
+        int height = 0;
+        while(Node){
+            height++;
+            Node = Node->right;
         }
         return height;
-     }
-     int findHeightRight(TreeNode* node){
-        int height = 0;
-        while(node){
-            height++;
-            node = node->right;
-        }
-        return height;
-     }
+    }
 };
