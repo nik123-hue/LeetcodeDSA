@@ -1,6 +1,7 @@
 class Solution {
 public:
     int countNodes(TreeNode* root) {
+        if (root==NULL) return 0;
         int lh = findLeftHeight(root);
         int rh = findRightHeight(root);
         if(lh==rh) return (1<<lh)-1;
