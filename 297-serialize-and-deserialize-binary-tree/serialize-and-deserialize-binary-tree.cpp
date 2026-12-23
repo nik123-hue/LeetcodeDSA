@@ -1,6 +1,5 @@
 class Codec {
 public:
-
     // Encodes a tree to a single string.
     string serialize(TreeNode* root) {
         if(!root) return "";
@@ -20,7 +19,6 @@ public:
          return s;
         
     }
-
     // Decodes your encoded data to tree.
     TreeNode* deserialize(string data) {
         if(data.size()==0) return NULL;
